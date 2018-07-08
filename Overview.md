@@ -47,34 +47,40 @@ C/C++用の neosnippet 向けスニペットです。
 
 これら2つのスニペットを組み合わせて利用していきます。
 
-1. `typedef`
-2. `typedef ${1:#:typename} ${2:#:new typename};${0}`
-3. `typedef struct ${2:#:new typename};${0}`
-4. `typedef struct ${1:#:typename} ${2:#:variable_or_process}${0} ${2:#:new typename};${0}`
-5. `typedef struct Container ${2:#:variable_or_process}${0} ${2:#:new typename};${0}`
-5. `typedef struct Container {} ${0} ${2:#:new typename};${0}`
-6. `typedef struct _Container { ${1:#:contents} }${0} ${0} ${2:#:new typename};${0}`
-7. 
+    typedef
+
+    typedef ${1:#:typename} ${2:#:new typename};${0}
+
+    typedef struct ${2:#:new typename};${0}
+
+    typedef struct ${1:#:typename} ${2:#:variable_or_process}${0} ${2:#:new typename};${0}
+
+    typedef struct Container ${2:#:variable_or_process}${0} ${2:#:new typename};${0}
+    
+    typedef struct Container {} ${0} ${2:#:new typename};${0}
+
+    typedef struct _Container { ${1:#:contents} }${0} ${0} ${2:#:new typename};${0}
+
     typedef struct _Container { 
       int x;
       int y;
     }${0} ${0} ${2:#:new typename};${0}
-8.  
+
     typedef struct _Container { 
       int x;
       int y;
     } ${0} ${2:#:new typename};${0}
-9.  
+
     typedef struct _Container { 
       int x;
       int y;
     } ${2:#:new typename};${0}
-9.  
+
     typedef struct _Container { 
       int x;
       int y;
     } Container;${0}
-10.  
+
     typedef struct _Container { 
       int x;
       int y;
