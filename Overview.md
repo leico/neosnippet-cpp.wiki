@@ -47,13 +47,18 @@ C/C++用の neosnippet 向けスニペットです。
 
 これら2つのスニペットを組み合わせて利用していきます。
 
-    typedef
+1. 
+    * 
+        typedef
+2. 
+    * 
+        typedef ${1:#:typename} ${2:#:new typename};${0}
+3. 
+    * 
+        typedef struct ${2:#:new typename};${0}
 
-    typedef ${1:#:typename} ${2:#:new typename};${0}
-
-    typedef struct ${2:#:new typename};${0}
-
-    typedef struct ${1:#:typename} ${2:#:variable_or_process}${0} ${2:#:new typename};${0}
+    * 
+        typedef struct ${1:#:typename} ${2:#:variable_or_process}${0} ${2:#:new typename};${0}
 
     typedef struct Container ${2:#:variable_or_process}${0} ${2:#:new typename};${0}
     
