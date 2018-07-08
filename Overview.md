@@ -74,24 +74,27 @@ C/C++用の neosnippet 向けスニペットです。
       int y;
     }${0} ${0} ${2:#:new typename};${0}
     ```
-
+9.  ```c
     typedef struct _Container { 
       int x;
       int y;
     } ${0} ${2:#:new typename};${0}
-
+    ```
+10. ```c
     typedef struct _Container { 
       int x;
       int y;
     } ${2:#:new typename};${0}
-
+    ```
+11. ```c
     typedef struct _Container { 
       int x;
       int y;
     } Container;${0}
-
+    ```
+12. ```c
     typedef struct _Container { 
       int x;
       int y;
     } Container;
-
+    ```
